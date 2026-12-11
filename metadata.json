@@ -1,0 +1,8 @@
+{
+  "name": "BG – BALA GAMING",
+  "description": "BG – BALA GAMING: PLAY • EXPLORE • ENJOY. Premium multi-platform 2D \u0026 3D gaming hub with racing, cricket, puzzle, strategy, and arcade games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

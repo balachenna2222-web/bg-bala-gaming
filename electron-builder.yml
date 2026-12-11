@@ -1,0 +1,40 @@
+appId: com.balagaming.bggaming
+productName: BG – BALA GAMING
+copyright: Copyright © 2026 BG – BALA GAMING
+asar: true
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - build/icon.png
+  - build/icon.ico
+  - package.json
+  - "!node_modules/**/*"
+
+npmRebuild: false
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  executableName: BG Gaming
+  artifactName: BG-Gaming-Setup.exe
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: BG Gaming
+  uninstallDisplayName: BG – BALA GAMING
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  runAfterFinish: true

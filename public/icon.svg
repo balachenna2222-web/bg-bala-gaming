@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="100%" stop-color="#05070D" />
+    </linearGradient>
+    <linearGradient id="crestGrad" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="150" y1="150" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <path
+    d="M256 64L424 160V352L256 448L88 352V160L256 64Z"
+    stroke="url(#crestGrad)"
+    stroke-width="18"
+    fill="#0E1424"
+  />
+  <path
+    d="M168 186H236C260 186 276 199 276 220C276 234 268 244 256 249C271 255 280 267 280 284C280 309 261 326 234 326H168V186ZM198 212V241H230C241 241 247 235 247 226C247 217 241 212 230 212H198ZM198 265V299H232C244 299 251 292 251 282C251 272 244 265 232 265H198Z"
+    fill="url(#silverGrad)"
+  />
+  <path
+    d="M348 250H304V276H332C328 291 317 300 301 300C280 300 267 285 267 256C267 227 281 212 302 212C315 212 325 218 331 228L355 212C344 194 325 184 301 184C262 184 236 212 236 256C236 300 261 328 300 328C335 328 356 304 356 266V250H348Z"
+    fill="url(#crestGrad)"
+  />
+</svg>
